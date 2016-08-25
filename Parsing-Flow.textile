@@ -1,4 +1,4 @@
-h1. Parser flow:
+h1. Parsing flow:
 
 There are 3 principal entities: Document, Parser and Formatter.
 
@@ -21,3 +21,9 @@ h2. Formatter (IFormatter):
 * At least for now, this will use a Regex to work. Will see if we need to speed up things.
 
 * A Formatter depending on the configuration (Strategy Pattern Ftw).
+
+h2. Other classes:
+
+h3. MarkRegex:
+
+This class contains the Regex and RegexUtils needed by the IFormatters.

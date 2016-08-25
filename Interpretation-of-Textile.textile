@@ -1,0 +1,27 @@
+There are Layout, Phrase and Special marks. We are allowed to put some html attributes to each.
+
+h2. Layout
+
+The layout ones are:
+
+# b[qc]     -> block[quotes|code]
+# div       -> divs
+# notextile -> notextile applied for the now
+# pre       -> 
+# h[1-6]
+# fn\d+     -> footnote + number
+# p
+
+Blocks affect a line if they got one dot (\.), and will affect till other block if uses double dot (\.\.).
+
+h2. Phrase 
+
+They are:
+
+#
+#
+#
+#
+#
+
+Refer to "Redcloth Textile":http://redcloth.org/textile documentation.

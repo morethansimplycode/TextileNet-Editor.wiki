@@ -1,20 +1,18 @@
-h1. Parsing flow:
-
 There are 3 principal entities: Document, Parser and Formatter.
 
-h2. Document:
+h2. Document
 
 * Document can be contructed with a Type(HTML, *Textile*), an OutputType(*HTML*, Latex, Textile), a Stream, a TextWriter, a String or a file name.
 
 * This will represente the initial configuration and will be passed to Parser.
 
-h2. Parser (IParser):
+h2. Parser (IParser)
 
 * This class will read the source and give them to the correct Formatter, line by line. He will write in an output Stream, TextWritter or String.
 
 * Probably, there will be many parser to speed up all the configuration (Strategy Pattern Ftw).
 
-h2. Formatter (IFormatter):
+h2. Formatter (IFormatter)
 
 * This will take a Line, a Type and an OutputType and will give the Line parsed.
 
@@ -22,8 +20,8 @@ h2. Formatter (IFormatter):
 
 * A Formatter depending on the configuration (Strategy Pattern Ftw).
 
-h2. Other classes:
+h2. Other classes
 
-h3. MarkRegex:
+h3. MarkRegex
 
 This class contains the Regex and RegexUtils needed by the IFormatters.

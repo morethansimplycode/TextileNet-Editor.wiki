@@ -7,10 +7,10 @@ The layout ones are:
 # b[qc]     -> block[quotes|code]
 # div       -> divs
 # notextile -> notextile applied for the now
-# pre       -> 
-# h[1-6]
+# pre       -> pre block
+# h[1-6]    -> headers
 # fn\d+     -> footnote + number
-# p
+# p         -> paragraph
 
 Blocks affect a line if they got one dot (\.), and will affect till other block if uses double dot (\.\.).
 
